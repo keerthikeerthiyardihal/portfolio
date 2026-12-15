@@ -18,7 +18,7 @@ def page(fname, title, active, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Figtree:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header><div class="wrap bar">
@@ -37,7 +37,7 @@ def page(fname, title, active, body):
 </body></html>'''
     open(fname, "w", encoding="utf-8").write(out)
 
-sign = f'<div class="sign"><img src="assets/signature.png" alt="Signature of {NAME}"><span>{NAME}</span></div>'
+sign = f'<div class="sign"><img src="signature.png" alt="Signature of {NAME}"><span>{NAME}</span></div>'
 tags = lambda items: "".join(f'<span class="tag">{e(i)}</span>' for i in items)
 lis = lambda items: "<ul class='dots'>" + "".join(f"<li>{e(i)}</li>" for i in items) + "</ul>"
 
@@ -70,7 +70,7 @@ edu = "".join(f"<p><b>{e(d)}</b></p><p>{e(i)}, {y}</p>" for d, i, y in EDU)
 resume = f'''<section class="hero" style="padding-bottom:24px"><div class="wrap"><div>
 <h1>Resume</h1><p class="role">{NAME}</p><p class="lead">{e(OBJECTIVE)}</p>
 <div class="actions"><a class="btn primary" href="{DL}" download>Download Resume + Bio-data</a></div>{sign}</div>
-<div class="portrait"><img src="assets/photo.jpg" alt="Portrait of {NAME}"></div></div></section>
+<div class="portrait"><img src="photo.jpg" alt="Portrait of {NAME}"></div></div></section>
 <section class="alt"><div class="wrap grid2">
 <div class="panel"><h3>Education</h3>{edu}</div>
 <div class="panel"><h3>Skills</h3>{skills}</div></div></section>
@@ -99,7 +99,7 @@ skill_rows = [("Technical skills", "C, Python, Java, SQL, HTML, CSS, JavaScript"
               ("Hobbies", ", ".join(HOBBIES))]
 bio = f'''<section><div class="wrap"><h1 style="font-size:2.8rem">Bio-data</h1>
 <p class="sub">Personal and academic details of {NAME}.</p>
-<div class="bio"><div class="portrait"><img src="assets/photo.jpg" alt="Passport photo of {NAME}"></div>
+<div class="bio"><div class="portrait"><img src="photo.jpg" alt="Passport photo of {NAME}"></div>
 <div><h2 style="font-size:1.4rem">Personal details</h2>{kv(rows)}
 <h2 style="font-size:1.4rem">Educational details</h2>{kv(edu_rows)}
 <h2 style="font-size:1.4rem">Skills and interests</h2>{kv(skill_rows)}
